@@ -87,8 +87,10 @@ To lock the vault using the lock vault command:
 The lock screen will be displayed, prompting you to enter the password to unlock the vault.
 
 ## Features ToDo
-- Offline video background
-- Encrypt + Decrypt
+- [ ] Offline video background
+- [ ] Encrypt + Decrypt
+- [ ] Wallpaper options + settings
+- [ ] Opacity and Blur settings
 
 ## FAQs
 
