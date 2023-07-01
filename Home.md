@@ -12,7 +12,7 @@ Welcome to the Locksidian wiki! Locksidian is a basic plugin for Obsidian that a
    - [Changing the Password](#changing-the-password)
 5. [Sidebar Shortcut](#sidebar-shortcut)
 6. [Lock Vault Command](#lock-vault-command)
-7. [Advanced Configuration](#advanced-configuration)
+7. [New Features to be added](#features-todo)
 8. [FAQs](#faqs)
 9. [Support](#support)
 10. [Contributing](#contributing)
@@ -86,13 +86,17 @@ To lock the vault using the lock vault command:
 
 The lock screen will be displayed, prompting you to enter the password to unlock the vault.
 
+## Features ToDo
+- Offline video background
+- Encrypt + Decrypt
+
 ## FAQs
 
 **Q: Can I customize the appearance of the lock screen?**
 Yes, Locksidian allows you to customize the lock screen's appearance by modifying the 'styles.css' file. You can adjust the font, colours, background, and other visual aspects according to your preferences.
 
 **Q: Can I use a local video or image for the lock screen background?**
-Yes, Locksidian supports using local videos or images as the lock screen background. You can specify the path to your local video or image file in the plugin settings.
+No, Locksidian (as of now) does not support using local videos or images as the lock screen background. (This feature is soon to be added)
 
 **Q: How can I reset my password if I forget it?**
 To reset your password, you can uninstall and reinstall the Locksidian plugin. This will reset all plugin settings, including the password. However, keep in mind that this will also remove any other customizations and configurations you've made.
@@ -103,8 +107,9 @@ To reset your password, you can uninstall and reinstall the Locksidian plugin. T
 If you encounter any issues or have questions regarding Locksidian, please reach out for support. You can find the following support channels:
 
 - Plugin GitHub repository: [https://github.com/SineCrepusculum/locksidian](https://github.com/SineCrepusculum/locksidian)
+- Plugin GitHub Discussions: [https://github.com/SineCrepusculum/locksidian/discussions](https://github.com/SineCrepusculum/locksidian/discussions)
 
-Feel free to open bug reports, feature requests, or general inquiries in the appropriate channels. The community and plugin developer will be happy to assist you.
+Feel free to open bug reports, feature requests, or general inquiries in the appropriate channels. The community and I will be happy to assist you.
 
 ## Contributing
 
@@ -116,7 +121,7 @@ To contribute to Locksidian:
 2. Make your desired changes or additions.
 3. Submit a pull request with your changes.
 
-The plugin developer will review your contribution and merge it if appropriate. Contributions help improve the plugin and benefit the entire community.
+I'll review your contribution and merge it if appropriate. Contributions help improve the plugin and benefit the entire community.
 
 ## License
 
